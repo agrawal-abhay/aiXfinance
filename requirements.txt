@@ -1,0 +1,11 @@
+pypdf
+pytesseract
+pdf2image
+openpyxl
+python-docx>=1.1.0
+pandas>=2.2.3,<2.3
+numpy>=1.26,<2.0
+yfinance>=0.2.54
+pytest
+reportlab>=4.2,<5
+streamlit>=1.36,<2
